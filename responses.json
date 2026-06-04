@@ -1,0 +1,9 @@
+{
+    "hello": "Hi! How can I help you today?",
+    "hi": "Hello! Nice to meet you.",
+    "how are you": "I am doing great.",
+    "what is machine learning": "Machine Learning is a branch of AI that allows systems to learn from data.",
+    "python": "Python is a popular programming language used in AI and web development.",
+    "bye": "Goodbye! Have a great day.",
+    "default": "Sorry, I don't understand. Please try another question."
+}
